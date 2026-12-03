@@ -1,6 +1,8 @@
 *.exe
 *.o
 *.obj
+*.docx
+*.mp4
 .vscode/
 *.out
 gitTask.txt
